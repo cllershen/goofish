@@ -1,0 +1,914 @@
+[
+  {
+    "timestamp": 1775951804.918918,
+    "datetime": "2026-04-12 07:56:44",
+    "user_id": "tb3735469986",
+    "distance": 258.4302614270024,
+    "total_steps": 25,
+    "model": "physics_fast",
+    "overshoot_ratio": 1.069595114717934,
+    "base_delay": 0.012066264819590274,
+    "acceleration_curve": 1.77732333927513,
+    "y_jitter_max": 2.495816727583325,
+    "random_state_snapshot": [
+      4133067683,
+      1593083109,
+      1269252875,
+      2746679590,
+      1065470219
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -20.728697988432714,
+      "approach_offset_y": 12.89253232348015,
+      "approach_steps": 10,
+      "approach_pause": 0.12086089401940354,
+      "precision_steps": 8,
+      "precision_pause": 0.09209732172438957,
+      "skip_hover": false,
+      "hover_pause": 0.3143276016416587,
+      "pre_down_pause": 0.1328275972822354,
+      "post_down_pause": 0.14982559207835502,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.9434662273344848,
+        1.056854213068564
+      ],
+      "pre_up_pause": 0.05360873999576838,
+      "post_up_pause": 0.035780295407617,
+      "total_elapsed_time": 3.281193971633911
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 25,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 1,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-04-12 07:56:44"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1775960604.04751,
+    "datetime": "2026-04-12 10:23:24",
+    "user_id": "tb3735469986",
+    "distance": 257.82426155991766,
+    "total_steps": 22,
+    "model": "physics_fast",
+    "overshoot_ratio": 1.0423338707782406,
+    "base_delay": 0.0076405197747794135,
+    "acceleration_curve": 1.9461193215932244,
+    "y_jitter_max": 2.49157744734915,
+    "random_state_snapshot": [
+      1310899159,
+      3242478315,
+      3187883195,
+      4037756901,
+      3052820541
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -21.981922754769815,
+      "approach_offset_y": 14.24270669749358,
+      "approach_steps": 9,
+      "approach_pause": 0.10126711356590029,
+      "precision_steps": 8,
+      "precision_pause": 0.1103034550563107,
+      "skip_hover": false,
+      "hover_pause": 0.3128076082415217,
+      "pre_down_pause": 0.1142288406888811,
+      "post_down_pause": 0.12601607501024475,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.940142517427398,
+        1.1383350767412543
+      ],
+      "pre_up_pause": 0.052635391200100815,
+      "post_up_pause": 0.05352676659210323,
+      "total_elapsed_time": 3.7542810440063477
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 22,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 2,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-04-12 10:23:24"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1775978731.797625,
+    "datetime": "2026-04-12 15:25:31",
+    "user_id": "tb3735469986",
+    "distance": 257.6123925761423,
+    "total_steps": 28,
+    "model": "physics_fast",
+    "overshoot_ratio": 1.1026089414317315,
+    "base_delay": 0.010236124491686599,
+    "acceleration_curve": 1.576152891344269,
+    "y_jitter_max": 1.887792507735433,
+    "random_state_snapshot": [
+      3288094725,
+      671949770,
+      3596452312,
+      2292639684,
+      4234349858
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -20.665192857322257,
+      "approach_offset_y": 14.683713359556837,
+      "approach_steps": 8,
+      "approach_pause": 0.08000151825572285,
+      "precision_steps": 8,
+      "precision_pause": 0.07601671089262399,
+      "skip_hover": false,
+      "hover_pause": 0.3089305946092507,
+      "pre_down_pause": 0.14669625792101162,
+      "post_down_pause": 0.103458832883647,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.9044929963183221,
+        1.0864936054571563
+      ],
+      "pre_up_pause": 0.022398049326665247,
+      "post_up_pause": 0.051885484938204926,
+      "total_elapsed_time": 2.7154481410980225
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 28,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 3,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-04-12 15:25:31"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777786889.433354,
+    "datetime": "2026-05-03 13:41:29",
+    "user_id": "tb3735469986",
+    "distance": 258.360979183901,
+    "total_steps": 26,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.01,
+    "base_delay": 0.008993844070975955,
+    "acceleration_curve": 1.821653101907636,
+    "y_jitter_max": 2.3401026756555607,
+    "random_state_snapshot": [
+      1045514129,
+      1011555264,
+      4003998786,
+      129018365,
+      3872567462
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -19.229844573105787,
+      "approach_offset_y": 14.647238138672291,
+      "approach_steps": 11,
+      "approach_pause": 0.0651355688708655,
+      "precision_steps": 8,
+      "precision_pause": 0.12653353581154636,
+      "skip_hover": false,
+      "hover_pause": 0.31109015148821234,
+      "pre_down_pause": 0.15694703850262143,
+      "post_down_pause": 0.11743557265283049,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.8687491854216111,
+        1.0600783573097026
+      ],
+      "pre_up_pause": 0.04810819932391422,
+      "post_up_pause": 0.05601269797340484,
+      "total_elapsed_time": 2.0812160968780518
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 26,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 1,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 13:41:29"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777788746.2499049,
+    "datetime": "2026-05-03 14:12:26",
+    "user_id": "tb3735469986",
+    "distance": 258.47508230004007,
+    "total_steps": 28,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.0466871027879125,
+    "base_delay": 0.013382199342086263,
+    "acceleration_curve": 1.713051627024429,
+    "y_jitter_max": 2.5191713521840136,
+    "random_state_snapshot": [
+      30021255,
+      2856428339,
+      608450996,
+      839062794,
+      1863122003
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -23.493763166053668,
+      "approach_offset_y": 14.712679549158906,
+      "approach_steps": 11,
+      "approach_pause": 0.09264239224257387,
+      "precision_steps": 8,
+      "precision_pause": 0.12972523176984913,
+      "skip_hover": false,
+      "hover_pause": 0.31104540079020637,
+      "pre_down_pause": 0.12467711538334517,
+      "post_down_pause": 0.11166190000484137,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.8864090121024001,
+        1.1102883979432967
+      ],
+      "pre_up_pause": 0.04509952973219343,
+      "post_up_pause": 0.04938558837100526,
+      "total_elapsed_time": 3.443389892578125
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 28,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 2,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 14:12:26"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777790966.8099132,
+    "datetime": "2026-05-03 14:49:26",
+    "user_id": "tb3735469986",
+    "distance": 257.7019812764067,
+    "total_steps": 31,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.054152699572232,
+    "base_delay": 0.01568004756772526,
+    "acceleration_curve": 1.7428839726855014,
+    "y_jitter_max": 2.88561046984334,
+    "random_state_snapshot": [
+      3637233941,
+      1479168943,
+      1171705382,
+      476410815,
+      1619850164
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -19.3213994796861,
+      "approach_offset_y": 17.345372382330986,
+      "approach_steps": 12,
+      "approach_pause": 0.13558643926423702,
+      "precision_steps": 7,
+      "precision_pause": 0.09342831851824947,
+      "skip_hover": false,
+      "hover_pause": 0.29759241577407014,
+      "pre_down_pause": 0.10832482685230573,
+      "post_down_pause": 0.13759111237231222,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.8929479044044102,
+        1.1408453012477024
+      ],
+      "pre_up_pause": 0.04360045707905029,
+      "post_up_pause": 0.023394688599423973,
+      "total_elapsed_time": 3.179250955581665
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 31,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 2,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 14:49:26"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777791014.8774168,
+    "datetime": "2026-05-03 14:50:14",
+    "user_id": "tb3735469986",
+    "distance": 258.4215109837259,
+    "total_steps": 34,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.01,
+    "base_delay": 0.010785945074281046,
+    "acceleration_curve": 1.6641365537491866,
+    "y_jitter_max": 1.9630621708052318,
+    "random_state_snapshot": [
+      379475006,
+      2597054750,
+      3658291891,
+      3973742559,
+      3987148733
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -23.925097603008357,
+      "approach_offset_y": 18.616304552282646,
+      "approach_steps": 12,
+      "approach_pause": 0.14484131896306118,
+      "precision_steps": 9,
+      "precision_pause": 0.10936920641232006,
+      "skip_hover": false,
+      "hover_pause": 0.3292808893169144,
+      "pre_down_pause": 0.11539077608615261,
+      "post_down_pause": 0.11372024817449096,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.9207537938863515,
+        1.0645526027363785
+      ],
+      "pre_up_pause": 0.021298848383717622,
+      "post_up_pause": 0.039864855145719656,
+      "total_elapsed_time": 3.193880081176758
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 34,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 3,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 14:50:14"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777796310.1976461,
+    "datetime": "2026-05-03 16:18:30",
+    "user_id": "tb3735469986",
+    "distance": 257.6170235886232,
+    "total_steps": 33,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.0973573402902328,
+    "base_delay": 0.010567290405809582,
+    "acceleration_curve": 1.945882931507243,
+    "y_jitter_max": 2.569772411371443,
+    "random_state_snapshot": [
+      2189678414,
+      4089055969,
+      892043230,
+      3749350625,
+      2786951225
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -17.81448252467107,
+      "approach_offset_y": 16.227418339730814,
+      "approach_steps": 11,
+      "approach_pause": 0.0976710340665076,
+      "precision_steps": 9,
+      "precision_pause": 0.1051736490927533,
+      "skip_hover": false,
+      "hover_pause": 0.31929340341030094,
+      "pre_down_pause": 0.11750254713815711,
+      "post_down_pause": 0.12060583250884782,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.9413947600021713,
+        1.0928722186424311
+      ],
+      "pre_up_pause": 0.025534776940779047,
+      "post_up_pause": 0.021294354744033923,
+      "total_elapsed_time": 3.276175022125244
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 33,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 3,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 16:18:30"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777802856.399195,
+    "datetime": "2026-05-03 18:07:36",
+    "user_id": "tb3735469986",
+    "distance": 257.8658653277775,
+    "total_steps": 29,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.01,
+    "base_delay": 0.012257799559688174,
+    "acceleration_curve": 1.8717830638985085,
+    "y_jitter_max": 2.8417669940556625,
+    "random_state_snapshot": [
+      3996530101,
+      502722677,
+      3772791499,
+      1444429626,
+      2555919871
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -17.15497789145382,
+      "approach_offset_y": 19.083334235403402,
+      "approach_steps": 9,
+      "approach_pause": 0.12853885371014898,
+      "precision_steps": 7,
+      "precision_pause": 0.11509558691706048,
+      "skip_hover": false,
+      "hover_pause": 0.32204474536250904,
+      "pre_down_pause": 0.12005469135751845,
+      "post_down_pause": 0.11888533368950212,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.946207445994909,
+        1.1395096182953968
+      ],
+      "pre_up_pause": 0.041304772786315905,
+      "post_up_pause": 0.04524826257134261,
+      "total_elapsed_time": 3.533581256866455
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 29,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 1,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 18:07:36"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777806001.217974,
+    "datetime": "2026-05-03 19:00:01",
+    "user_id": "tb3735469986",
+    "distance": 257.66809086832893,
+    "total_steps": 32,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.0694840881895138,
+    "base_delay": 0.011362286401284089,
+    "acceleration_curve": 1.6947523253911552,
+    "y_jitter_max": 2.426140283151501,
+    "random_state_snapshot": [
+      3791025367,
+      1650175895,
+      4175592746,
+      136812706,
+      1943479204
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -16.349171637392494,
+      "approach_offset_y": 15.61718085599415,
+      "approach_steps": 13,
+      "approach_pause": 0.10783635105416212,
+      "precision_steps": 7,
+      "precision_pause": 0.10383264940903744,
+      "skip_hover": false,
+      "hover_pause": 0.34556132573317816,
+      "pre_down_pause": 0.14241938667675885,
+      "post_down_pause": 0.12636932773444898,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.8578003985640066,
+        1.0633195788313274
+      ],
+      "pre_up_pause": 0.033785661702567235,
+      "post_up_pause": 0.056075441523910016,
+      "total_elapsed_time": 3.0079610347747803
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 32,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 1,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 19:00:01"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777813655.8397372,
+    "datetime": "2026-05-03 21:07:35",
+    "user_id": "tb3735469986",
+    "distance": 257.7499653322931,
+    "total_steps": 26,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.0692596246550776,
+    "base_delay": 0.012230387513883119,
+    "acceleration_curve": 1.807487830620795,
+    "y_jitter_max": 2.846452908088739,
+    "random_state_snapshot": [
+      187185115,
+      3511479389,
+      1448538859,
+      965827540,
+      2861702744
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -22.832421881661304,
+      "approach_offset_y": 17.569204131127098,
+      "approach_steps": 11,
+      "approach_pause": 0.10472361056984264,
+      "precision_steps": 8,
+      "precision_pause": 0.10830742102259502,
+      "skip_hover": false,
+      "hover_pause": 0.31048631744117006,
+      "pre_down_pause": 0.10335612292939014,
+      "post_down_pause": 0.11997281615772076,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.9246110743643718,
+        1.0647522950655317
+      ],
+      "pre_up_pause": 0.014191204538443313,
+      "post_up_pause": 0.03876564330102043,
+      "total_elapsed_time": 3.333249807357788
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 26,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 1,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 21:07:35"
+    },
+    "success": true
+  },
+  {
+    "timestamp": 1777818745.9208791,
+    "datetime": "2026-05-03 22:32:25",
+    "user_id": "tb3735469986",
+    "distance": 258.1999364378332,
+    "total_steps": 32,
+    "model": "physics_fast_learned",
+    "overshoot_ratio": 1.043691238292798,
+    "base_delay": 0.013607980636050388,
+    "acceleration_curve": 1.8744670392103262,
+    "y_jitter_max": 1.848717197737084,
+    "random_state_snapshot": [
+      1478508491,
+      2787448250,
+      377533991,
+      973674725,
+      2066997499
+    ],
+    "slide_behavior": {
+      "approach_offset_x": -16.571906289651025,
+      "approach_offset_y": 14.489190197065199,
+      "approach_steps": 10,
+      "approach_pause": 0.11262739879748426,
+      "precision_steps": 8,
+      "precision_pause": 0.13852486464623387,
+      "skip_hover": false,
+      "hover_pause": 0.3076657969939651,
+      "pre_down_pause": 0.10343351746287549,
+      "post_down_pause": 0.13597693968304483,
+      "move_steps_range": [
+        1,
+        3
+      ],
+      "delay_variation": [
+        0.9281752945035281,
+        1.0724394318029962
+      ],
+      "pre_up_pause": 0.05935993306625466,
+      "post_up_pause": 0.054243625280398666,
+      "total_elapsed_time": 3.3079440593719482
+    },
+    "base_delay_old": 0,
+    "jitter_x_range": [
+      0,
+      0
+    ],
+    "jitter_y_range": [
+      0,
+      0
+    ],
+    "slow_factor": 0,
+    "acceleration_phase": 0,
+    "fast_phase": 0,
+    "slow_start_ratio": 0,
+    "trajectory_point_count": 32,
+    "final_left_px": 0,
+    "completion_used": false,
+    "completion_steps": 0,
+    "profile_id": "mac_chrome_120_pro",
+    "headless": true,
+    "verification_result": {
+      "status": "success",
+      "attempt": 3,
+      "soft_success": false,
+      "cookie_refresh_confirmed": true,
+      "feedback": {
+        "status": "success",
+        "source": "container_missing",
+        "message": "滑块容器已消失"
+      },
+      "profile_id": "mac_chrome_120_pro",
+      "headless": true,
+      "updated_at": "2026-05-03 22:32:25"
+    },
+    "success": true
+  }
+]

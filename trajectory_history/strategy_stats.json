@@ -1,0 +1,37 @@
+{
+  "attempt_1_default": {
+    "total": 0,
+    "success": 0,
+    "fail": 0
+  },
+  "attempt_2_cautious": {
+    "total": 0,
+    "success": 0,
+    "fail": 0
+  },
+  "attempt_3_fast": {
+    "total": 0,
+    "success": 0,
+    "fail": 0
+  },
+  "attempt_3_slow": {
+    "total": 0,
+    "success": 0,
+    "fail": 0
+  },
+  "attempt_1_ultra_fast_optimized": {
+    "total": 62,
+    "success": 10,
+    "fail": 52
+  },
+  "attempt_2_ultra_fast_optimized": {
+    "total": 51,
+    "success": 4,
+    "fail": 47
+  },
+  "attempt_3_ultra_fast_optimized": {
+    "total": 45,
+    "success": 7,
+    "fail": 38
+  }
+}

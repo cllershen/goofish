@@ -1,0 +1,30 @@
+{
+  "strategy_stats": {
+    "conservative": {
+      "success": 0,
+      "fail": 0,
+      "total": 0
+    },
+    "standard": {
+      "success": 3,
+      "fail": 26,
+      "total": 29
+    },
+    "aggressive": {
+      "success": 3,
+      "fail": 7,
+      "total": 10
+    },
+    "learned_with_jitter": {
+      "success": 15,
+      "fail": 104,
+      "total": 119
+    }
+  },
+  "dynamic_weights": {
+    "conservative": 0.4499294781382229,
+    "standard": 0.14104372355430186,
+    "aggressive": 0.40902679830747524
+  },
+  "last_updated": "2026-05-03 22:32:25"
+}
